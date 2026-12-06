@@ -1,0 +1,72 @@
+[
+  {
+    "context": "Workspace",
+    "bindings": {
+      "alt-s": "zed::OpenSettingsFile",
+      "alt-k": "zed::OpenKeymapFile",
+      "ctrl-/": "terminal_panel::Toggle",
+      // "space e": "project_panel::ToggleFocus",
+    }
+  },
+  {
+    "context": "Editor && vim_mode == normal",
+    "bindings": {     
+      "ctrl-h": "workspace::ActivatePaneLeft",
+      "ctrl-j": "workspace::ActivatePaneDown",
+      "ctrl-k": "workspace::ActivatePaneUp",
+      "ctrl-l": "workspace::ActivatePaneRight",
+      "ctrl-/": "terminal_panel::Toggle",
+      
+      "z a": "editor::ToggleFold",
+      "z o": "editor::UnfoldLines",
+      "z c": "editor::Fold",
+      "z M": "editor::FoldAll",
+      "z R": "editor::UnfoldAll",
+      "z A": "editor::ToggleFoldRecursive",
+      "z C": "editor::FoldRecursive",
+      "z O": "editor::UnfoldRecursive",
+      
+      "shift-h": "pane::ActivatePreviousItem",
+      "shift-l": "pane::ActivateNextItem",
+      "shift-t": "theme_selector::Toggle",
+      
+      "space c": "command_palette::Toggle",
+      "space c l": "workspace::ToggleCenteredLayout",
+      "space e": "project_panel::ToggleFocus",
+      "space f": "editor::Format",
+      "space g": "git_panel::ToggleFocus",
+      "space i": "editor::OrganizeImports",
+      "space o": "outline::Toggle",     
+      "space q": "pane::CloseActiveItem",
+      "space q a": "pane::CloseAllItems",
+      "space [": "editor::GoToDiagnostic",
+      "space ]": "editor::GoToPreviousDiagnostic",
+      "space |": "pane::SplitVertical",
+      "space _": "pane::SplitHorizontal",
+      "space space": "file_finder::Toggle",
+    }
+  },
+  {
+    "context": "Terminal",
+    "bindings": {
+      "ctrl-h": "workspace::ActivatePaneLeft",
+      "ctrl-j": "workspace::ActivatePaneDown",
+      "ctrl-k": "workspace::ActivatePaneUp",
+      "ctrl-l": "workspace::ActivatePaneRight",
+    }
+  },
+  {
+    "context": "ProjectPanel",
+    "bindings": {
+      "ctrl-h": "workspace::ActivatePaneLeft",
+      "ctrl-l": "workspace::ActivatePaneRight",
+      "space e": "workspace::ToggleRightDock"
+    }
+  },
+  {
+    "context": "GitPanel",
+    "bindings": {
+      "space g": "git_panel::Close",
+    },
+  }
+]

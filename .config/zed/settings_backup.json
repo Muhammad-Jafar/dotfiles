@@ -1,0 +1,100 @@
+{
+  "document_symbols": "on",
+  "document_folding_ranges": "on",
+  "semantic_tokens": "combined",
+  "edit_predictions": {
+    "provider": "zed"
+  },
+  "lsp_document_colors": "none",
+  "inlay_hints": {
+    "show_parameter_hints": false,
+    "show_type_hints": false,
+    "show_value_hints": false,
+    "show_other_hints": false
+  },
+  "show_completion_documentation": false,
+  "git": {
+    "inline_blame": {
+      "enabled": false
+    },
+    "git_gutter": "hide"
+  },
+  "indent_guides": {
+    "coloring": "fixed",
+    "background_coloring": "disabled"
+  },
+  "toolbar": {
+    "code_actions": true
+  },
+  "gutter": {
+    "breakpoints": true
+  },
+  "auto_signature_help": false,
+  "current_line_highlight": "line",
+  "reduce_motion": "on",
+  "autoscroll_on_clicks": true,
+  "preview_tabs": {
+    "enable_preview_from_project_panel": false
+  },
+  "title_bar": {
+    "show_project_items": true
+  },
+  "terminal": {
+    "font_weight": 450.0
+  },
+  "ui_font_family": "CaskaydiaMono Nerd Font Propo",
+  "markdown_preview_font_size": 21.0,
+  "buffer_line_height": "standard",
+  "cli_default_open_behavior": "existing_window",
+  "project_panel": { "scrollbar": {
+                               "show": "auto"
+                     },
+                     "indent_size": 21.0,
+                     "hide_hidden": false,
+                     "hide_root": true,
+                     "git_status_indicator": true,
+                     "diagnostic_badges": true,
+                     "bold_folder_labels": true,
+                     "file_icons": true,
+                     "folder_icons": true,
+                     "entry_spacing": "comfortable",
+                     "hide_gitignore": true,
+                     "default_width": 250.0,
+                     "dock": "right" },
+  "outline_panel": { "dock": "left" },
+  "collaboration_panel": { "dock": "left" },
+  "agent": { "default_profile": "write",
+             "default_model": {
+                   "provider": "ollama",
+                   "model": "qwen2.5-coder:3b",
+                   "enable_thinking": false
+             },
+             "dock": "right", "favorite_models": [], "model_parameters": [] },
+  "git_panel": { "dock": "left" },
+  "relative_line_numbers": "enabled",
+  "vim": { "use_smartcase_find": true,
+           "toggle_relative_line_numbers": true },
+  "ui_font_weight": 350.0,
+  "buffer_font_weight": 500.0,
+  "buffer_font_size": 21.0,
+  "proxy": "",
+  "sticky_scroll": { "enabled": true },
+  "which_key": { "enabled": true },
+  "autosave": "on_focus_change",
+  "ui_font_size": 21.0,
+  "agent_buffer_font_size": 21.0,
+  "agent_ui_font_size": 21.0,
+  "buffer_font_family": "JetBrainsMono Nerd Font",
+  "icon_theme": {
+    "mode": "system",
+    "light": "Zed (Default)",
+    "dark": "Warm Charmed Icons",
+  },
+  "vim_mode": true,
+  "base_keymap": "JetBrains",
+  "theme": {
+    "mode": "system",
+    "light": "Ayu Light",
+    "dark": "Omazed",
+  },
+}

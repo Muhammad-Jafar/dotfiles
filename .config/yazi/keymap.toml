@@ -1,0 +1,14 @@
+[mgr]
+prepend_keymap = [
+  { on = ["T"], run = "plugin toggle-pane min-preview", desc = "Show or hide preview pane" },
+
+  # Local disk / partition
+  { on = ["M", "p"], run = "plugin mount", desc = "Mount local disk partition" },
+
+  # Android / GVFS
+  { on = ["M", "m"], run = "plugin gvfs -- select-then-mount --jump", desc = "Mount device and jump" },
+  { on = ["M", "u"], run = "plugin gvfs -- select-then-unmount", desc = "Unmount device" },
+
+  # KDE Connect
+  { on = ["<C-s>"], run = "plugin kdeconnect-send", desc = "Send selected files via KDE Connect" },
+]
